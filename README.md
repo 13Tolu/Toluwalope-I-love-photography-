@@ -2,5 +2,5 @@
 repository for personal webpage 
 
 This webpage is about photography.
-It has an image of a camera - a may rb 67.
-It has recommendations for cameras.
+It has an image of a camera - a mamiya rb 67.
+It has 3 recommendations for cameras.
