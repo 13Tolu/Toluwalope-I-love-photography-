@@ -16,15 +16,11 @@ h1 {
 div {
     display: flex;
     justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
     padding: 10px;
 }
 
 img {
-    width: 30%;
-    min-width: 200px;
-    max-width: 100%;
+    width: 50%;
+    max-width: 400px;
     height: auto;
 }
